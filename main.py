@@ -1,18 +1,20 @@
 # SPDX-License-Identifier: MIT
-"""Emit the final BTC Tomorrow: Sharpest Price Call Wins entry text to /output/entry.txt."""
-import os
+"""BTC tomorrow entry: write the judged call to /output/entry.txt."""
+from pathlib import Path
 
-ENTRY = (
-    'BTC reclaims $48,764 tomorrow and closes near $49,400 as BlackRock, Coinbase and Fidelity backing a post-quantum plan turns quantum fear into a bid. Dead on an hourly close below $46,150.'
+ENTRY_TEXT = (
+    "BTC reclaims $48,764 tomorrow and closes near $49,400 as BlackRock, "
+    "Coinbase and Fidelity backing a post-quantum plan turns quantum "
+    "fear into a bid. Dead on an hourly close below $46,150."
 )
 
 
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY + "\n")
-    print(ENTRY)
+def write_entry() -> None:
+    target = Path("/output/entry.txt")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(ENTRY_TEXT + "\n", encoding="utf-8")
+    print(ENTRY_TEXT)
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()

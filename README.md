@@ -4,8 +4,9 @@
 [![rank](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/herusetiawan27/btc-tomorrow-call/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/leaderboard)
 [![reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/herusetiawan27/btc-tomorrow-call/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
 
-> BTC reclaims $48,764 tomorrow and closes near $49,400 as BlackRock, Coinbase and Fidelity backing a post-quantum plan turns quantum fear into a bid. Dead on an hourly close below $46,150.
+A committed two-sentence call: reclaim $48,764, close near $49,400,
+with an hourly close below $46,150 as the invalidation.
 
-Run `python3 main.py` to write the entry to `/output/entry.txt`.
+Running `python3 main.py` writes the call to `/output/entry.txt`.
 
-License: MIT (SPDX-License-Identifier: MIT).
+MIT licensed; see the LICENSE file for the full text.
