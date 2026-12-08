@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the BTC Tomorrow: Sharpest Price Call Wins entry to /output/entry.txt."""
+"""Emit the final BTC Tomorrow: Sharpest Price Call Wins entry text to /output/entry.txt."""
 import os
 
 ENTRY = (
